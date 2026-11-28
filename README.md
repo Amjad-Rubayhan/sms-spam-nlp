@@ -75,6 +75,9 @@ Notes:
   because the models start with random numbers.
 - BERT needs internet, because the notebook downloads the model.
 - Notebooks 11, 12, 15 and 16 use the saved files in the data folder.
+- Notebooks 09, 10, 13 and 14 read train_prep_v2.csv and test_prep_v2.csv from the
+  same folder as the notebook. On Google Colab, upload these two files
+  (from the data folder) before you run them.
 
 ## Results
 All models use the same test file (data/test_v2.csv): 1,026 messages (125 spam).
