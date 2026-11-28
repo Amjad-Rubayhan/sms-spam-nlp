@@ -72,8 +72,6 @@ Files from Week 4:
 
 This week we worked on Task 4 (LSTM).
 We ran the LSTM notebooks on Google Colab.
-We did this work early, before Week 5 started,
-so the dates of these commits on GitHub are before 9 Nov.
 
 | Student ID | Name | What he did |
 |---|---|---|
