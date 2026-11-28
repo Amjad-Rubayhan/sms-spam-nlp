@@ -1,5 +1,5 @@
 # Weekly Plan
-Version 1.4
+Version 1.5
 
 Every week, we write here what we did and who did it.
 
@@ -15,11 +15,11 @@ This is the work we did in Week 1.
 | S230013941 | Abdullah Alshubayli | Wrote this weekly plan |
 
 Files from Week 1:
-- `notebooks/01_load_and_split.ipynb`
-- `data/train.csv` and `data/test.csv`
+- `notebooks/01_load_and_split_v1(old).ipynb`
+- `data/train_v1.csv` and `data/test_v1.csv`
 - `README.md`
-- `report/report.md`
-- `docs/weekly_plan.md`
+- `Report/Report.md`
+- `Docs/weekly_plan.md`
 
 ## Week 2 (19 - 25 Oct)
 
@@ -44,9 +44,9 @@ Files from Week 3:
 - `data/train_v2.csv` and `data/test_v2.csv`
 - `data/train_clean_v2.csv` and `data/test_clean_v2.csv`
 - `data/train_prep_v2.csv` and `data/test_prep_v2.csv`
-- `report/report.md` and the charts in `report/`
+- `Report/Report.md` and the charts in `Report/`
 - `README.md`
-- `docs/weekly_plan.md`
+- `Docs/weekly_plan.md`
 
 ## Week 4 (2 - 8 Nov)
 
@@ -65,8 +65,8 @@ Files from Week 4:
 - `notebooks/07_logistic_regression.ipynb`
 - `notebooks/08_compare_errors.ipynb`
 - `data/pred_nb.csv` and `data/pred_lr.csv`
-- `report/report.md`
-- `docs/weekly_plan.md`
+- `Report/Report.md`
+- `Docs/weekly_plan.md`
 
 ## Week 5 (9 - 15 Nov)
 
@@ -90,10 +90,10 @@ Files from Week 5:
 - `data/pred_lstm.csv` and `data/lstm_history.csv`
 - `data/lstm_variants.csv`
 - `data/model_comparison.csv` and `data/all_predictions.csv`
-- `report/report.md` and the charts `chart5_lstm_learning.png`,
+- `Report/Report.md` and the charts `chart5_lstm_learning.png`,
   `chart6_lstm_variants.png` and `chart7_all_models.png`
 - `README.md`
-- `docs/weekly_plan.md`
+- `Docs/weekly_plan.md`
 
 ## Week 6 (16 - 22 Nov)
 
@@ -115,7 +115,25 @@ Files from Week 6:
 - `data/pred_bert.csv` and `data/bert_history.csv`
 - `data/bert_variants.csv`
 - `data/model_comparison_final.csv` and `data/all_predictions_final.csv`
-- `report/report.md` and the charts `chart8_bert_learning.png`,
+- `Report/Report.md` and the charts `chart8_bert_learning.png`,
   `chart9_bert_variants.png` and `chart10_all_models.png`
 - `README.md`
-- `docs/weekly_plan.md`
+- `Docs/weekly_plan.md`
+
+## Week 7 (23 - 29 Nov)
+
+This week we checked our files and fixed names and paths before the final submission.
+
+| Student ID | Name | What he did |
+|---|---|---|
+| S220008217 | Amjad Rubayhan | Updated the README (folder names and our recommendation) |
+| S220045072 | Mohammed Baaqil | Added a note to the README about running the notebooks on Google Colab |
+| S230008796 | Abdulrahman Alrimi | Fixed the file and folder names in this weekly plan and added this week |
+| S230013941 | Abdullah Alshubayli | Fixed the path where notebooks 04, 12 and 16 save the charts |
+
+Files from Week 7:
+- `README.md`
+- `notebooks/04_charts.ipynb`
+- `notebooks/12_lstm_charts.ipynb`
+- `notebooks/16_bert_charts.ipynb`
+- `Docs/weekly_plan.md`
