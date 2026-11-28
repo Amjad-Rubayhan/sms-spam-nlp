@@ -25,7 +25,7 @@ https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 ## Folders
 - data: the dataset and the train and test files
 - notebooks: our Jupyter notebooks
-- Report: the report and the charts
+- Report: the charts
 - Docs: our weekly plan
 
 ## Data files
