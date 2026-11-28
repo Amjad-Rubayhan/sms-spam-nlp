@@ -25,8 +25,8 @@ https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 ## Folders
 - data: the dataset and the train and test files
 - notebooks: our Jupyter notebooks
-- report: the report and the charts
-- docs: our weekly plan
+- Report: the report and the charts
+- Docs: our weekly plan
 
 ## Data files
 | File | What it is |
@@ -114,6 +114,15 @@ We also tried other settings. We compared them on the validation data
 | BERT, learning rate 0.00002 | 95.9 |
 | BERT, learning rate 0.00005 | 95.4 |
 | DistilBERT, learning rate 0.00002 | 95.9 |
+
+## Our recommendation
+- Main model: Logistic Regression. It has the best F1 (96.4),
+  only 3 false alarms and 6 missed spam. It is simple, needs no GPU,
+  and it shows the weight of each word.
+- If no false alarm is allowed: Naive Bayes (0 false alarms, 11 spam missed).
+- BERT is good (F1 95.9), but it is much bigger and needs a GPU.
+  On our data it is not better than Logistic Regression.
+- The test data has only 125 spam messages, so the differences are small.
 
 ## Team
 | Student ID | Student Name |
